@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, Lock, Rocket } from 'lucide-react';
-import type { WidgetType } from '../../../shared/types';
+import type { WidgetType } from '@/shared/types';
 import { useStudioStore } from '../store/useStudioStore';
 
 export function WorkflowWizard() {

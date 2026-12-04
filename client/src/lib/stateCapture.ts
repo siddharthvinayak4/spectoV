@@ -1,6 +1,6 @@
 'use client';
 
-import type { StateSnapshot } from '../../../shared/types';
+import type { StateSnapshot } from '@/shared/types';
 import { makeStorageKey, saveLocalSnapshot } from './idbStore';
 import { useStudioStore } from '../store/useStudioStore';
 

@@ -19,5 +19,7 @@ dist/
 
 # Local SQLite database & OS files
 server/data/
+.vercel/
+**/.vercel/
 .DS_Store
 npm-debug.log*

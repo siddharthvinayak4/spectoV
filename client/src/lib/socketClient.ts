@@ -9,7 +9,7 @@ import type {
   StatePushPayload,
   StateSnapshot,
   SyncEventLog,
-} from '../../../shared/types';
+} from '@/shared/types';
 import {
   clearAllWorkspaceData,
   clearMutationQueue,

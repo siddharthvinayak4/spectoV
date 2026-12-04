@@ -3,7 +3,7 @@
 import React from 'react';
 import { Bell, ChevronRight, Lock, MessageSquarePlus, PanelRightClose, Trash2 } from 'lucide-react';
 import { useStudioStore } from '../store/useStudioStore';
-import { evaluateFormulaSafe } from '../../../shared/defaults';
+import { evaluateFormulaSafe } from '@/shared/defaults';
 
 export function InspectorPanel() {
   const {

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Calculator, History, Search, Sliders } from 'lucide-react';
-import type { WidgetType } from '../../../shared/types';
+import type { WidgetType } from '@/shared/types';
 import { useStudioStore } from '../store/useStudioStore';
 
 export function ScratchpadAndFilters() {

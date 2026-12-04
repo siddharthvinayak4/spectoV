@@ -1,5 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { StateSnapshot } from '../../../shared/types';
+import type { StateSnapshot } from '@/shared/types';
 
 export interface LocalSnapshotRecord {
   storageKey: string; // `${workspaceId}::${deviceId}`

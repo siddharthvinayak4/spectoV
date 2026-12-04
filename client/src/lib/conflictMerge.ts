@@ -1,5 +1,5 @@
-import type { ConflictItem, StateSnapshot, WidgetEntity } from '../../../shared/types';
-import { computeUnsavedChangeCount, evaluateFormulaSafe } from '../../../shared/defaults';
+import type { ConflictItem, StateSnapshot, WidgetEntity } from '@/shared/types';
+import { computeUnsavedChangeCount, evaluateFormulaSafe } from '@/shared/defaults';
 
 export type ConflictChoice = 'local' | 'remote' | 'merge';
 

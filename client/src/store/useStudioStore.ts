@@ -12,12 +12,12 @@ import type {
   WidgetEntity,
   WidgetType,
   WorkflowWizardState,
-} from '../../../shared/types';
+} from '@/shared/types';
 import {
   computeUnsavedChangeCount,
   createDefaultSnapshot,
   evaluateFormulaSafe,
-} from '../../../shared/defaults';
+} from '@/shared/defaults';
 import type { QueuedMutationRecord } from '../lib/idbStore';
 
 export type SyncStatus = 'connecting' | 'synced' | 'syncing' | 'offline' | 'conflict';

@@ -2,8 +2,8 @@
 
 import React from 'react';
 import { BarChart3, Calculator, FileText, GripVertical, TrendingUp } from 'lucide-react';
-import type { WidgetEntity } from '../../../shared/types';
-import { evaluateFormulaSafe } from '../../../shared/defaults';
+import type { WidgetEntity } from '@/shared/types';
+import { evaluateFormulaSafe } from '@/shared/defaults';
 
 interface WidgetCardProps {
   widget: WidgetEntity;

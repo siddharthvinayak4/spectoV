@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { AlertTriangle, GitMerge, Laptop, Tablet } from 'lucide-react';
-import type { ConflictItem, WidgetEntity } from '../../../shared/types';
+import type { ConflictItem, WidgetEntity } from '@/shared/types';
 import { buildResolvedSnapshot, type ConflictChoice } from '../lib/conflictMerge';
 import { emitConflictResolution } from '../lib/socketClient';
 import { useStudioStore } from '../store/useStudioStore';

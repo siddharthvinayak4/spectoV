@@ -17,7 +17,7 @@ import {
   TrendingUp,
   Workflow,
 } from 'lucide-react';
-import type { ActiveTab, UserRole, WidgetType } from '../../../shared/types';
+import type { ActiveTab, UserRole, WidgetType } from '@/shared/types';
 import { useStudioStore } from '../store/useStudioStore';
 
 export function Sidebar() {
