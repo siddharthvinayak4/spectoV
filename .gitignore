@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js & Build Outputs
+.next/
+**/.next/
+out/
+**/out/
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Environment Variables
+.env
+.env*
+**/.env
+**/.env*
+
+# Local SQLite database & OS files
+server/data/
+.DS_Store
+npm-debug.log*
